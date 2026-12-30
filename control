@@ -1,0 +1,9 @@
+Package: com.local.bookspdffix
+Name: BooksPDFFix
+Version: 2.2.0
+Architecture: iphoneos-arm64
+Description: Keeps annotated PDFs in Apple Books from growing without bound: losslessly compacts the file when a book is closed.
+Maintainer: Skye-XD
+Author: Skye-XD
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)

@@ -1,0 +1,6 @@
+Static arm64 iOS libraries linked into the tweak:
+  lib/libqpdf.a  qpdf 11.9.1  (cmake: -DBUILD_SHARED_LIBS=OFF -DREQUIRE_CRYPTO_NATIVE=ON
+                               -DUSE_IMPLICIT_CRYPTO=OFF -DCMAKE_MACOSX_BUNDLE=OFF, target libqpdf/libqpdf.a)
+  lib/libjpeg.a  libjpeg-turbo 3.0.4 (cmake: -DENABLE_SHARED=OFF -DWITH_SIMD=OFF -DWITH_TURBOJPEG=OFF)
+Both cross-compiled with the Theos Linux toolchain (clang 11) against iPhoneOS16.5.sdk,
+deployment target iOS 15.0. include/qpdf is qpdf's public header directory.
